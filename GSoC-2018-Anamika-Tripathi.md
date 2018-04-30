@@ -1,5 +1,9 @@
 # About Me
-An open source enthusiast, tech blogger, and an occasional speaker. Currently in the pre-final year, aiming to be an Android expert. 
+An open source enthusiast, tech blogger, and an occasional speaker. Pursuing BTech from GTBIT, IP University and aiming to be an Android expert. 
+
+## Profile Links
+
+[Gmail](mailto:anamikatripathi1601@gmail.com) | [My Blog](https://medium.com/@anamikatripathi1601) | [GitHub](https://github.com/geekanamika) | [LinkedIn](https://www.linkedin.com/in/geekanamika/) 
 
 ## Work Hours
 
@@ -13,13 +17,6 @@ An open source enthusiast, tech blogger, and an occasional speaker. Currently in
 | Saturday  | 10:00 - 18:00 | ALL Teams Meeting | Zoom, Slack |
 | Sunday  | 10:00 - 18:00 | N/A | Slack |
 
-## Short Bio
-
-A sophomore at IIT Kanpur and an open source enthusiast.
-
-## Profile Links
-
-[Gmail](mailto:anamikatripathi1601@gmail.com) | [My Blog](https://medium.com/@anamikatripathi1601) | [GitHub](https://github.com/geekanamika) | [LinkedIn](https://www.linkedin.com/in/geekanamika/) 
 
 ### Weekly Status Report for Week 1
 
