@@ -1,5 +1,5 @@
 # About Me
-An open source enthusiast and a tech blogger. Currently in the pre-final year, aiming to be an Android expert.
+An open source enthusiast, tech blogger, and an occasional speaker. Currently in the pre-final year, aiming to be an Android expert. Feminist. 
 
 ## Work Hours
 
