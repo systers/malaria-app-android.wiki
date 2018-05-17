@@ -20,6 +20,7 @@ An open source enthusiast, tech blogger, and an occasional speaker. Pursuing BTe
 ### Weekly Status Report for Week 1 ( Community Bonding )
 
 **What have you accomplished this week (list specific items accomplished)?**
+
 1. Attended GSoC happy hour
 2. Attended Infra-Android Kick off meeting
 3. Attended Infra-Android Weekly meeting
@@ -38,9 +39,11 @@ Yes, I had to go through each guidelines in slack/mail & keep them as marked in 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
 N/A
+
 **Is further assistance necessary to resolve existing issues?**
 
 Yes
+
 **What do you plan to accomplish next week?**
 
 1. Attend all weekly meetings
@@ -53,38 +56,79 @@ Lagging
 ### Weekly Status Report for Week 2 (Community bonding)
 
 **What have you accomplished this week (list specific items accomplished)?**
+
 1. Attended GSoC Happy hours, Team building session.
 2. Attended Infra-Android weekly meetings & communicated with mentors.
 3. Scheduled(1:1 mentor with @Manisha & discussed deliverable of this week)
 4. Solved hard-corded lint issues & updated PR.
-3. Create a blog about my GSoC experience & shared it on social media.
+3. Create a blog about my [GSoC journey](https://medium.com/@anamikatripathi1601/gsoc18-journey-so-far-cc857c309a59) & shared it on social media.
 5. Documented all meeting minutes in GSoC folder
 6. Worked on coding guidelines for Android
 
-TBD
-
 **What issues or roadblocks have you encountered this week?**
+
 1. Documentation of meeting minutes
 2. Practical exams(it'll end on 4may)
 3. Scheduling a Visa appointment date.
 3. Less communication & finalizing the timeline for coding period
 
 **Have they been resolved, and if so, how?**
+
 Solved more than 75% of them.
 Visa appointment scheduled, documented meeting minutes & got reviews on slack.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
 Less communication with mentors. I've set up 1:1 session with Mentors in upcoming week to finalize timeline.
 
 **Is further assistance necessary to resolve existing issues?**
+
 No.
 
 **What do you plan to accomplish next week?**
+
 1. Attend all weekly meetings.
 2. Update timeline & discuss it with mentors/fellow GSoC students.
 3. Finalize coding guidelines & libraries to be used for maintaing consistency in Android Projects.
 
 **How does your progress compare to your project schedule?**
+
+On time.
+
+***
+### Weekly Status Report for Week 3 (Community bonding)
+
+**What have you accomplished this week (list specific items accomplished)?**
+1. Attended team building session, All team weekly meeting & two 1:1 session with Mentors,GSoC happy hours.
+2. Improved the timeline as per discussion.
+3. Completed the android coding guidelines in Google Docs.  
+2. Created the entities for Room database in Powerup Repo, created PR & updated as changes requested.
+1. Created second blog on [Community Bonding Period](https://medium.com/@anamikatripathi1601/community-bonding-period-gsoc18-7391f3f9f394).
+4. Reported & closed issues which were not required on powerup repo.
+
+**What issues or roadblocks have you encountered this week?**
+
+Anxiety & Headache
+
+**Have they been resolved, and if so, how?**
+
+Yes, by meditation.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Attend all weekly meetings.
+2. Work as per timeline
+
+**How does your progress compare to your project schedule?**
+
 On time.
 
 ***
