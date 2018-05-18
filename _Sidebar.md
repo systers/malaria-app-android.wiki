@@ -14,7 +14,7 @@
 **GSoC Students**
 * **[2014 - Aneke Chimdindu](https://github.com/systers/malaria-app-android/wiki/GSoC-2014-Aneke-Chimdindu)**
 * **[2015 - Ankita Kalra](https://github.com/systers/malaria-app-android/wiki/GSoC-2015-Ankita-Kalra-&-Bruno-Henriques#ankita-kalra)**
-* **[2015 - Bruno Henriques](https://github.com/systers/malaria-app-android/wiki/GSoC-2015-Ankita-Kalra-&-Bruno-Henriques#bruno-henriques)
+* **[2015 - Bruno Henriques](https://github.com/systers/malaria-app-android/wiki/GSoC-2015-Ankita-Kalra-&-Bruno-Henriques#bruno-henriques)**
 * **[2016 - Yatna Verma](https://github.com/systers/malaria-app-android/wiki/GSoC-2016-Yatna-Verma)**
 * **[2018 - Anamika Tripathi](https://github.com/systers/malaria-app-android/wiki/GSoC-2018-Anamika-Tripathi)**
 * **[GSoC All Final Reports](https://github.com/systers/malaria-app-android/wiki/GSoC-All-Final-Reports)**
