@@ -8,8 +8,8 @@
   - [PR Best Practices](https://github.com/systers/malaria-app-android/wiki/PR-Best-Practices)
 
 **Documentation**
-* [Setup And Install] (https://github.com/systers/malaria-app-android/wiki/Building-the-Repository)
-* [Application Design] (https://github.com/systers/malaria-app-android/wiki/Application-Design)
+* [Setup And Install](https://github.com/systers/malaria-app-android/wiki/Building-the-Repository)
+* [Application Design](https://github.com/systers/malaria-app-android/wiki/Application-Design)
  
 **GSoC Students**
 * [2014 - Aneke Chimdindu](https://github.com/systers/malaria-app-android/wiki/GSoC-2014-Aneke-Chimdindu)
