@@ -3,7 +3,7 @@
 * [Home](https://github.com/systers/malaria-app-android/wiki)
 * [About Systers](http://systers.io/)
 * [Getting Started](https://github.com/systers/malaria-app-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22First+Timers+Only%22)
-* How To Contribute
+* [How To Contribute](http://systers.io/open-source-workflow)
   - [Issue Reporting Best Practices](https://github.com/systers/malaria-app-android/wiki/Issue-Reporting-Best-Practices)
   - [PR Best Practices](https://github.com/systers/malaria-app-android/wiki/PR-Best-Practices)
 
