@@ -59,3 +59,12 @@ When you are creating a new class or a method, do not forget to add class/method
 3. Do not add the merge commits to the PR
 4. Usually use a single commit for a single issue, unless the issues are related or contain a significant code change.
 5. There are certain kind of files you do not add to source control. If you already don't know about them, please do a quick search and find them and remove them from your commit. 
+
+// Manju added below @manjumegh, please reach out to her in case of any comment/changes.
+// Just extending to existing Best Practices. It would be single place to consolidate for all student developers:
+1. Each commit should be as small as possible, but no smaller.
+2. The smallest a commit can be is a single cohesive idea: don't make commits so small that they are meaningless on their own.
+3. There should be a one-to-one mapping between ideas and commits: each commit should build one idea, and each idea should be implemented by one commit.
+4. Turn large commits into small commits by dividing large problems into smaller problems and solving the small problems one at a time.
+5. Never add dead code in commit, please clean it before sending for review.
+6. All code change shouldbe along with unit test. Having at least 80% branch coverage and line coverage. (Though, ideally target should be 90%)
