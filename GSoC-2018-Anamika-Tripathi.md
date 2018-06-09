@@ -132,3 +132,42 @@ No.
 On time.
 
 ***
+
+### Weekly Status Report for Week 1 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+1. Created Issue 1123 & it's PR.
+2. Searched various libraries for csv reader, discussed it with mentors & created a specific file for it.
+3. Reported issues which were not required on powerup repo.
+2. Created the entities for Room database in Powerup Repo, created PR & updated as changes requested.
+1. Attended Infra-Android weekly meeting.
+2. Attended GSoC Happy hours, discussed various scholarships/internship in May's office hours.
+5. Attended two 1:1 session with Mentors.
+1. Created Issue 1130 & two PRs 1133,1137.
+
+**What issues or roadblocks have you encountered this week?**
+
+End term Exam preparation
+
+**Have they been resolved, and if so, how?**
+
+Prioritized work & divided time between preparation & code. 
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Attend weekly project meeting, schedule 1:1 session with mentors.
+2. Appear for End term exams 
+
+**How does your progress compare to your project schedule?**
+
+On time.
+
+***
