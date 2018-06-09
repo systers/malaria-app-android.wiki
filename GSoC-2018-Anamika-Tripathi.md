@@ -171,3 +171,38 @@ No.
 On time.
 
 ***
+
+### Weekly Status Report for Week 2 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+1. Updated 1137 as per mentors' reviews.
+2. Created Issue 1138 for this week.  
+3. Attended infra-android weekly meeting & 1:1 with May.
+1. Attended 1:1 session with Mentor(Manju).
+
+**What issues or roadblocks have you encountered this week?**
+
+End term Exams ( May 21-May 29)
+
+**Have they been resolved, and if so, how?**
+
+Focussed more on the exams during this week, informed mentors about it. 
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+1. Attend 1:1 scheduled session with Mentors, discuss timeline (lagging work)
+2. Create another PR for open issue 1138.
+3. Publish weekly blog
+4. Attend GCI Grand prize trip as a Mentor.
+
+**How does your progress compare to your project schedule?**
+
+Lagging (approximately 5 days)
+***
