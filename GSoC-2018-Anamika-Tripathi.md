@@ -240,3 +240,39 @@ No.
 
 Lagging (1 week)
 ***
+
+### Weekly Status Report for Week 4 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+1. Published Room-beginner tutorial blog & shared it on the public channel.
+1. Created Issue 1165 & working on it's PR.
+2. Attended 1:1 session with mentors & discussed timeline & prioritized the work. 
+3. Drafted a part-1 blog on MVP & shared in the public channel.
+4. Attended GCI Winners Trip & got to meet many amazing Googler/students/mentors/parents.
+
+**What issues or roadblocks have you encountered this week?**
+
+Jetlag due to timezon changes (12:30 hours difference)
+
+**Have they been resolved, and if so, how?**
+
+No
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Catching up with lag work, informed mentors about schedule & seek extended permission
+
+**Is further assistance necessary to resolve existing issues?**
+
+Yes.
+
+**What do you plan to accomplish next week?**
+1. Submit PR on 1165, attend weekly meetings. 
+2. Update lint PR on Malaria-repo.
+3. Publish MVP-Part 2 blog after getting mentor reviews.
+4. Appear for last 2 end term exams.
+
+**How does your progress compare to your project schedule?**
+
+Lagging
+***
