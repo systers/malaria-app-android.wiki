@@ -206,3 +206,37 @@ No.
 
 Lagging (approximately 5 days)
 ***
+
+### Weekly Status Report for Week 3 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+1. Created PR 1148 & discussed the codacy errors.
+2. Attended 1:1 session with Mentors & prioritized work accordingly.  
+3. Drafted a blog on Room & MVP.
+
+**What issues or roadblocks have you encountered this week?**
+
+N/a
+
+**Have they been resolved, and if so, how?**
+
+Yes
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+1. Create work session with Mentors & discuss few errors on open PR. 
+2. Updated PR as per reviews.
+3. Publish weekly blog after getting mentor reviews.
+4. Attend GCI Grand prize trip as a Mentor.
+
+**How does your progress compare to your project schedule?**
+
+Lagging (1 week)
+***
