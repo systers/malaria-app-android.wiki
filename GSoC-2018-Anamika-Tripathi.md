@@ -3,7 +3,7 @@ An open source enthusiast, tech blogger, and an occasional speaker. Pursuing BTe
 
 ## Profile Links
 
-[Gmail](mailto:anamikatripathi1601@gmail.com) | [My Blog](https://medium.com/@anamikatripathi1601) | [GitHub](https://github.com/geekanamika) | [LinkedIn](https://www.linkedin.com/in/geekanamika/) 
+[Gmail](mailto:anamikatripathi1601@gmail.com) | [My Blog](https://medium.com/@geekanamika) | [GitHub](https://github.com/geekanamika) | [LinkedIn](https://www.linkedin.com/in/geekanamika/) 
 
 ## Work Hours
 
@@ -275,4 +275,40 @@ Yes.
 **How does your progress compare to your project schedule?**
 
 Lagging
+***
+
+### Weekly Status Report for Week 5 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+1. Published GCI Grand prize Trip [experience](https://medium.com/@geekanamika/gci-grand-prize-trip-experience-57a13736308f) blog & shared it on the public channel.
+1. Resolved PR for 1165 (bugs exists).
+2. Attended 1:1 session with mentors & asked for one-week extension for lagging work. 
+3. Published part-1 blog on MVP & shared in the public channel.
+4. Submitted first GSoC Evaluation.
+
+**What issues or roadblocks have you encountered this week?**
+
+End term exams.
+
+**Have they been resolved, and if so, how?**
+
+Yes, It ended on June 13th.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Asked mentors for an extension & approved in 1:1 session. 
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+1. Submit PR on 1165(bug-free), attend weekly meetings. 
+2. Update lint PR on Malaria-repo(lagging work)
+3. Publish MVP-Part 2 blog after getting mentor reviews.
+4. Update phase 2 timeline with mentors' reviews.
+
+**How does your progress compare to your project schedule?**
+
+Lagging(1 week), I will catch up with by next week.
 ***
