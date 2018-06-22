@@ -312,3 +312,42 @@ No.
 
 Lagging(1 week), I will catch up with by next week.
 ***
+
+### Weekly Status Report for Week 6 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+1. Contacted mentors to fix timings for 1:1 session throughout the Phase 2.
+1. Published & shared Git Command blog in public channel(asked for extension in week 5).
+1. Created two new first-timers issues on malaria-repo. #316 & #317
+1. Attended one 1:1 with May, two work session with mentors.
+2. Updated lint PR for malria.
+1. Published & Shared GSoC week 5 [blog](https://medium.com/@geekanamika/mvp-understanding-the-boilerplate-code-f3ddd4e2636b)
+1. Created boilerplate code [PR](https://github.com/systers/malaria-app-android/pull/326) on malria-android.
+1. Created functional [PR](https://github.com/systers/powerup-android/pull/1199) on powerup-android.
+1. Created [Design doc](https://docs.google.com/document/d/1tvuckcfnPufGBVpbZC0wizlSwg203O2n5i6tDKw9KfY/edit) as suggested by Mentor.
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+1. Submit PR on Malria-MVP. 
+1. Attend Weekly Project meeting, two 1:1 session on Sunday & Thursday.
+1. Discuss how to merge powerup work with Rimjhim's work done.
+3. Create Constraint layout for powerup-layouts.
+
+**How does your progress compare to your project schedule?**
+
+On time. Though, new issues might add up to the deliverables.
+***
