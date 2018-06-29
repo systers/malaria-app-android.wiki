@@ -351,3 +351,41 @@ No.
 
 On time. Though, new issues might add up to the deliverables.
 ***
+
+### Weekly Status Report for Week 7 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended weekly project meetings, Resume review session.
+1. Attended two work session & one 1:1 with mentors.
+1. Published & Shared GSoC week 6 [blog](https://medium.com/@geekanamika/livedata-lifecycle-aware-component-4827d65696cf)
+1. Understood the SQLite dB of malaria app and shifted it to Room.
+1. Shifted all preferences to data directory for malaria-android. Updated Design doc as suggested by mentors.
+1. Read about Retrofit networking library & Junit+Mockito library & architecture components.
+1. Set up Macc & dependencies for Malaria-android for API calls.
+
+**What issues or roadblocks have you encountered this week?**
+
+Not able to setup Macc successfully & hence, not updated network directory for malaria-android.
+
+**Have they been resolved, and if so, how?**
+
+Not yet. 
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+I've informed mentors about the error & discussed it in slack channel too. 
+
+**Is further assistance necessary to resolve existing issues?**
+
+Yes.
+
+**What do you plan to accomplish next week?**
+1. Submit two major PR on Malaria-MVP. 
+1. Attend Weekly Project meeting, two 1:1 session on Sunday & Thursday.
+3. Create Constraint layout for powerup-layouts.
+
+**How does your progress compare to your project schedule?**
+
+On time. 
+***
