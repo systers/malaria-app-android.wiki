@@ -389,3 +389,40 @@ Yes.
 
 On time. 
 ***
+
+### Weekly Status Report for Week 8 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended weekly project meetings. 
+1. Attended one work session & one 1:1 with mentors.
+1. Published & Shared GSoC week 7.
+1. Attended family wedding (4days).
+
+**What issues or roadblocks have you encountered this week?**
+
+Nome
+
+**Have they been resolved, and if so, how?**
+
+Nome. 
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a. 
+
+**Is further assistance necessary to resolve existing issues?**
+
+Yes.
+
+**What do you plan to accomplish next week?**
+1. Submit two major PR on Malaria-MVP. 
+1. Attend Weekly Project meeting, two 1:1 session on Sunday & Thursday.
+3. Merge powerup work 
+4. Submit Gsoc evaluation 
+5. Write and share blog in public channel. 
+
+**How does your progress compare to your project schedule?**
+
+3-4 days late.  
+***
