@@ -426,3 +426,80 @@ Yes.
 
 3-4 days late.  
 ***
+### Weekly Status Report for Week 8 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended weekly project meetings. 
+1. Attended one work session & one 1:1 with mentors.
+1. Published & Shared GSoC week 7.
+1. Attended family wedding (4days).
+
+**What issues or roadblocks have you encountered this week?**
+
+Nome
+
+**Have they been resolved, and if so, how?**
+
+Nome. 
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a. 
+
+**Is further assistance necessary to resolve existing issues?**
+
+Yes.
+
+**What do you plan to accomplish next week?**
+1. Submit two major PR on Malaria-MVP. 
+1. Attend Weekly Project meeting, two 1:1 session on Sunday & Thursday.
+3. Merge powerup work 
+4. Submit Gsoc evaluation 
+5. Write and share blog in public channel. 
+
+**How does your progress compare to your project schedule?**
+
+3-4 days late.  
+***
+### Weekly Status Report for Week 9 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended weekly project meetings. 
+1. Attended three 1:1 session(Haroon- for malaria UX discussion, Rimjhim- powerup code merge & May- feedback session).
+1. Published & Shared GSoChttps://medium.com/@geekanamika/services-android-development-8ace249555d0 week 8 [blog on services- android]().
+1. Created new issues on malaria android: 334, 335, 336, 337.
+2. Closed irrelevant issues/PR on malaria-android with messages on it: 56, 42, 280, 47, 76, 231, 224, 223, 190, 284, 270, 271.
+1. Filled Gsoc evaluation.
+6. Updated Design doc as suggested by mentors.
+1. Send PR 333 with two large commits. 
+1. Created poll for UX of malaria & decided final workflow.
+
+**What issues or roadblocks have you encountered this week?**
+
+Internet issues.
+
+**Have they been resolved, and if so, how?**
+
+No. 
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Yes, recharged mbl sim for 4G net so that if broadband doesn't works, I can use mobile hotspot. 
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+1. Submit major PR on Malaria-MVP. 
+1. Attend Weekly Project meeting, two 1:1 session on Sunday & Thursday.
+3. Merge powerup work & send PR.
+4. Create constraint layout for powerup & send PR.
+5. Write and share blog in public channel. 
+
+**How does your progress compare to your project schedule?**
+
+On Time.  
+***
