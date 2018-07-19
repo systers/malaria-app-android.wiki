@@ -511,32 +511,33 @@ On Time.
 1. Attended weekly project meetings. 
 1. Attended 1:1 session(Manju- project discussion, Phase 3 deliverables & May- feedback session).
 1. Published & Shared GSoC week 9 [Resource naming convention for android](https://medium.com/mindorks/android-resource-naming-convention-42e4e8026614).
-1. Created new issues on malaria android: 339
-1. Sent PR 333 - major 
-1. Merge pre-game setup work done by Rimjhim (work for 1244)
+1. Created new issues on malaria android: 339, 343, 344 & 1244 on powerup-android.
+1. Sent PR 340, 341 for malaria android.
+1. Sent PR 1248 on powerup-android. 
 6. Updated Design doc as suggested by mentors.
+1. Shifted medicine store, rapid game, myth vs fact to MVP implementation for play icon in bottom navigation.
 
 **What issues or roadblocks have you encountered this week?**
 
-Internet issues.
+N/a
 
 **Have they been resolved, and if so, how?**
 
-No. 
+N/a. 
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-Yes, recharged mbl sim for 4G net so that if broadband doesn't works, I can use mobile hotspot. 
-
+N/a
 **Is further assistance necessary to resolve existing issues?**
 
 No.
 
 **What do you plan to accomplish next week?**
-1. Submit major PR on Malaria-MVP. 
+1. Submit PR for 343, 344.
 1. Attend Weekly Project meeting, two 1:1 session on Sunday & Thursday.
-3. Merge powerup work & send PR.
-4. Create constraint layout for powerup & send PR.
+3. Create new issues on malaria-android.
+4. Create available issues on malaria-android.
+5. Create available issues on powerup-android.
 5. Write and share blog in public channel. 
 
 **How does your progress compare to your project schedule?**
