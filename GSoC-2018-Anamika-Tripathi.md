@@ -544,3 +544,47 @@ No.
 
 On Time.  
 ***
+
+### Weekly Status Report for Week 11 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended weekly project meetings. 
+1. Attended 1:1 session(Manju- work session).
+1. Published & Shared GSoC week 10 [Malaria-android project update](https://medium.com/@geekanamika/malaria-android-project-update-836b679dcec0).
+1. Created new issues on malaria android.
+1. Sent PR 346 for malaria android.
+1. Completed implementation for Trip reminder activity.
+1. Updated UI for Trip reminder & related fragments/dialogs. 
+6. Updated Design doc as suggested by mentors.
+1. Completed Badge screen implementation.
+1. Gave GSoC demo for phase 1 & 2.
+
+**What issues or roadblocks have you encountered this week?**
+
+N/a
+
+**Have they been resolved, and if so, how?**
+
+N/a. 
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+1. Complete implementation for Home screen with ViewPager.
+1. Set alarm services as expected & notification for Malria-android.
+1. Write unit tests for the malaria-android database.
+3. Start checking performance of malaria-android application.
+5. Write and share blog in public channel. 
+1. Attend work sessions & project meeting.
+1. Complete documentation for powerup-android infrastrucuture changes.
+
+**How does your progress compare to your project schedule?**
+
+On Time.  
+***
