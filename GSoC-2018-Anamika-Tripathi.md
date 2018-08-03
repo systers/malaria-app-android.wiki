@@ -588,3 +588,51 @@ No.
 
 On Time.  
 ***
+
+### Weekly Status Report for Week 12 (Coding period)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended weekly project meetings. 
+1. Attended 1:1 session(Manju- work session, changed priority project deliverables).
+1. Attended 1:1 with May & GSoC happy hours.
+1. Published & Shared GSoC week 11 [Malaria-android project update](https://medium.com/mindorks/android-studio-tips-tricks-bf28c08f84f0).
+2. Closed #344, #343 , #327,352, 351, #295 on malaria-android
+1. Closed 1244,1165, 1128, 985, 968, 980 on powerup-android.
+1. Approved PR #353 on malaria-android.
+3. Created Issues #359 , 360 , 361, 362, 364, #357
+4. Created PR #363 , #358 , #355
+1. Improved performance by removing overdraw in many screens.
+3. Discussed possibility of improving UI/UX for Trip reminder screen in public channel.
+4. Hosted AMA session on hangouts for 1 hour.
+6. Resolved Lint issues for malaria-android from 542 to 421 warnings.
+5. Started creating layout for home screen by taking inspiration from old layout
+
+
+**What issues or roadblocks have you encountered this week?**
+
+N/a
+
+**Have they been resolved, and if so, how?**
+
+N/a. 
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+1. Complete implementation for Home screen with ViewPager.
+1. Set alarm services as expected & notification for Malria-android.
+3. Keep checking performance of malaria-android application.
+5. Write and share blog in public channel. 
+1. Attend work sessions & project meeting.
+1. Add comments wherever it's missing in malaria-android.
+
+**How does your progress compare to your project schedule?**
+
+On Time.  
+***
